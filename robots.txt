@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://saimumazam.github.io/sitemap.xml
+Sitemap: https://saimumazam.github.io/my-personal-website/sitemap.xml
